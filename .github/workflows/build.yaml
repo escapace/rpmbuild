@@ -42,6 +42,7 @@ jobs:
         env:
           RPMBUILD_IMAGE: local/rpmbuild
         run: |
+          ./manage build lua-luv
           ./manage build neovim
 
       - name: build tmux
