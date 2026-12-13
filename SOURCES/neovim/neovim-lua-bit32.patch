@@ -1,29 +1,30 @@
-Index: neovim-0.12.2/src/nvim/ex_cmds.lua
+Index: neovim-0.13.0/src/nvim/ex_cmds.lua
 ===================================================================
---- neovim-0.12.2.orig/src/nvim/ex_cmds.lua	2026-04-22 16:05:55.000000000 +0200
-+++ neovim-0.12.2/src/nvim/ex_cmds.lua	2026-05-12 07:38:24.458771680 +0200
+--- neovim-0.13.0.orig/src/nvim/ex_cmds.lua	2026-12-09 17:41:03.000000000 +0100
++++ neovim-0.13.0/src/nvim/ex_cmds.lua	2026-12-10 09:54:18.206206239 +0100
 @@ -1,4 +1,4 @@
 -local bit = require 'bit'
 +local bit = require 'bit32'
  
  local M = {}
  
-Index: neovim-0.12.2/runtime/lua/vim/lsp/_watchfiles.lua
+Index: neovim-0.13.0/runtime/lua/vim/lsp/_watchfiles.lua
 ===================================================================
---- neovim-0.12.2.orig/runtime/lua/vim/lsp/_watchfiles.lua	2026-04-22 16:05:55.000000000 +0200
-+++ neovim-0.12.2/runtime/lua/vim/lsp/_watchfiles.lua	2026-05-12 07:38:24.459095537 +0200
+--- neovim-0.13.0.orig/runtime/lua/vim/lsp/_watchfiles.lua	2026-12-09 17:41:03.000000000 +0100
++++ neovim-0.13.0/runtime/lua/vim/lsp/_watchfiles.lua	2026-12-10 09:54:43.291783341 +0100
 @@ -1,4 +1,4 @@
 -local bit = require('bit')
 +local bit = require('bit32')
- local glob = vim.glob
  local watch = vim._watch
- local protocol = require('vim.lsp.protocol')
-Index: neovim-0.12.2/runtime/lua/vim/lsp/semantic_tokens.lua
+ local log = require('vim.lsp.log')
+ local notify = require('vim._core.util').notify
+Index: neovim-0.13.0/runtime/lua/vim/lsp/semantic_tokens.lua
 ===================================================================
---- neovim-0.12.2.orig/runtime/lua/vim/lsp/semantic_tokens.lua	2026-04-22 16:05:55.000000000 +0200
-+++ neovim-0.12.2/runtime/lua/vim/lsp/semantic_tokens.lua	2026-05-12 07:38:40.731504227 +0200
-@@ -1,5 +1,5 @@
+--- neovim-0.13.0.orig/runtime/lua/vim/lsp/semantic_tokens.lua	2026-12-09 17:41:03.000000000 +0100
++++ neovim-0.13.0/runtime/lua/vim/lsp/semantic_tokens.lua	2026-12-10 09:54:32.935028762 +0100
+@@ -1,6 +1,6 @@
  local api = vim.api
+ local nvim_on = require('vim._core.util').nvim_on
 -local bit = require('bit')
 +local bit = require('bit32')
  local util = require('vim.lsp.util')
