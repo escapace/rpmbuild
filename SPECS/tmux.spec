@@ -1,5 +1,5 @@
 Name:           tmux
-Version:        3.8
+Version:        3.8a
 Release:        1%{?dist}
 Summary:        A terminal multiplexer
 
@@ -77,6 +77,9 @@ fi
 %{_unitdir}/tmux@.service
 
 %changelog
+* Wed Dec 16 2026 yyxi <178086254+yyxi@users.noreply.github.com> - 3.8a-1
+- Update to 3.8a
+
 * Thu Oct 29 2026 yyxi <178086254+yyxi@users.noreply.github.com> - 3.8-1
 - Update to 3.8
 
